@@ -4,7 +4,9 @@ Singulo のアンドロイド自動化と Applied Energistics 2（AE2）の ME �
 
 Applied Singulo connects Singulo's androids to Applied Energistics 2 (AE2) autocrafting. Link an Android ME Interface to a work order station to order supported crafting-table recipes from an ME terminal. Materials are kept separate by order, and finished items return to the ME network.
 
-Applied Singulo **0.2.2** adds compatibility with Singulo **0.23.x**. The runtime dependency also accepts **0.21.x–0.22.x**. Choose the matching Minecraft version and loader on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files). The table below links to the original 0.2.0 files for Singulo 0.21.x.
+Applied Singulo **0.2.4** は [Singulo 0.26.0（1.21.1 NeoForge）](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10158239) に対応します。従来の Singulo 0.23.x 環境には Applied Singulo 0.2.2 を使用してください。
+
+Applied Singulo **0.2.4** targets [Singulo **0.26.0** for Minecraft 1.21.1 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10158239). Keep Applied Singulo 0.2.2 in a Singulo 0.23.x profile. Choose matching builds on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files). The table below links to earlier 0.2.0 files for Singulo 0.21.x.
 
 ## 導入 / Installation
 
@@ -40,7 +42,7 @@ For eligible crafting-table recipes, AE2 fluid storage can supply the ingredient
 python3 tools/check_distribution.py # 配布 JAR 検査
 ```
 
-AE2・GuideME は `tools/dependencies.json` に固定した公式配布 URL から `libs/` へ自動ダウンロードされ、SHA-256 が一致しない JAR は削除して拒否します。Singulo 0.23.0 も公開済み公式 CurseForge JARをSHA-256照合して取得します（[詳細](docs/development.md#singulo-dependency)）。依存 JAR は Git に含めず、アドオンにも同梱しません。
+AE2・GuideME は `tools/dependencies.json` に固定した公式配布 URL から `libs/` へ自動ダウンロードされ、SHA-256 が一致しない JAR は削除して拒否します。Singulo 0.26.0 も公開済み公式 CurseForge JARをSHA-256照合して取得します（[詳細](docs/development.md#singulo-dependency)）。依存 JAR は Git に含めず、アドオンにも同梱しません。
 
 手元でビルドした Singulo などを試すときは `-PsinguloJar=/path/Singulo.jar`（`-Pae2Jar` / `-PguideMeJar` も同様）で上書きできます。上書きした JAR はハッシュ検査されないため、公開前の検証には使わないでください。サーバーは `runServer`。初回 EULA は利用者が確認してください。
 
