@@ -1,4 +1,4 @@
-> Applied Singulo 0.2.2 Beta / Minecraft 26.1.2 / Singulo 0.21.x–0.23.x.
+> Applied Singulo 0.2.4 Beta (development) / Minecraft 26.1.2 / Singulo 0.26.0.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
 
@@ -12,14 +12,14 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 ## 必須環境
 
 - Minecraft **26.1.2** / NeoForge **26.1.2.126+** / Java **25**
-- **Singulo 0.21.x–0.23.x**（Minecraft とローダーが一致するもの）
+- **Singulo 0.26.0**（Minecraft とローダーが一致するもの）
 - **AE2 26.1.13-beta 以上、26.2 未満**、**GuideME**（検証に使用した版: 26.1.14-beta）
-- [Applied Singulo 0.2.2 Beta のファイル一覧](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files)
+- この構成の 0.2.4 は準備中です。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
 ## 命名・ブランチ
 
 - 維持ブランチ: `26.1.2`
-- JAR: `Applied-Singulo-0.2.2-26.1.2N.jar`（`N`: NeoForge）
+- JAR: `Applied-Singulo-0.2.4-26.1.2N.jar`（`N`: NeoForge）
 
 ## 開発
 
@@ -30,7 +30,7 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 python3 tools/check_distribution.py # 配布 JAR 検査
 ```
 
-Singulo 0.23.0・AE2・GuideME は `tools/dependencies.json` に固定した公式配布 URL から `libs/` へ自動ダウンロードされ、SHA-256 を照合します（[詳細](docs/development.md)）。依存 JAR は Git に含めず、アドオンにも同梱しません。
+Singulo 0.26.0 の公開準備中は、CI が tools/dependencies.json に記録した本体の固定コミットからビルドします。AE2 と GuideME は公式 URL と SHA-256 で取得・検証します。依存 JAR は同梱しません。
 
 手元でビルドした Singulo などを試すときは `-PsinguloJar=/path/Singulo.jar`（`-Pae2Jar` / `-PguideMeJar` も同様）で上書きできます。上書きした JAR はハッシュ検査されないため、公開前の検証には使わないでください。サーバーは `runServer`。初回 EULA は利用者が確認してください。
 
