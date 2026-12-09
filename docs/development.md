@@ -44,3 +44,7 @@ See `docs/port-26.1.2.md` for port validation and limitations.
 ## Singulo 0.23 compatibility (Applied Singulo 0.2.2)
 
 CI validates against the official CurseForge Singulo 0.23.0 JAR for each supported loader. The runtime range is [0.21.0,0.24.0). Releases still require the maintained-branch CI receipt, exact immutable tags, and the existing CurseForge upload guard.
+
+## Applied Singulo 0.2.4 / Singulo 0.26.0 (pre-release)
+
+Core [PR #124](https://github.com/GenichiMaruo/Singulo/pull/124) head 1f3ebcf18f22b819685a46200cc81b40b22c2e66 and tested merge source dff72162aa750ec8dac81736fbd6c57a1764db10, [CI run 48262613785](https://github.com/GenichiMaruo/Singulo/actions/runs/48262613785). The source pin is explicitly unreleased, so CI withholds the release receipt. Before publication, replace the source pin with its approved CurseForge JAR URL and SHA-256 for the same loader, then rerun all tests and use only the new maintained-branch receipt. Do not publish any candidate based on the unreleased pin.
