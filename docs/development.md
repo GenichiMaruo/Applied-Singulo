@@ -27,3 +27,7 @@ Applied Singulo now requires **Singulo 0.19.0**, for the private crafting escrow
 ## Singulo 0.23 compatibility (Applied Singulo 0.2.2)
 
 CI validates against the official CurseForge Singulo 0.23.0 JAR for each supported loader. The runtime range is [0.21.0,0.24.0). Releases still require the maintained-branch CI receipt, exact immutable tags, and the existing CurseForge upload guard.
+
+## Applied Singulo 0.2.4 / Singulo 0.26.0 (pre-release)
+
+Core [PR #123](https://github.com/GenichiMaruo/Singulo/pull/123) head ad6dc4c36986d6937067b8b0e8624fb4aad851a2 and tested merge source 63daf52eed1e4c6cfcf4e62c0a3a1e4542a4390a, [CI run 48264753705](https://github.com/GenichiMaruo/Singulo/actions/runs/48264753705). The source pin is explicitly unreleased, so CI withholds the release receipt. Before publication, replace the source pin with its approved CurseForge JAR URL and SHA-256 for the same loader, then rerun all tests and use only the new maintained-branch receipt. Do not publish any candidate based on the unreleased pin.

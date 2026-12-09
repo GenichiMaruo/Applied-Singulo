@@ -1,4 +1,4 @@
-> Applied Singulo 0.2.2 Beta / Minecraft 1.20.1 / Singulo 0.21.x–0.23.x.
+> Applied Singulo 0.2.4 Beta (development) / Minecraft 1.20.1 / Singulo 0.26.0.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
 
@@ -12,14 +12,14 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 ## 必須環境
 
 - Minecraft **1.20.1** / Forge **47.4.26+** または NeoForge **47.1.106+** / Java **17**
-- **Singulo 0.21.x–0.23.x**（Minecraft とローダーが一致するもの）
+- **Singulo 0.26.0**（Minecraft とローダーが一致するもの）
 - **AE2 15.4.12 以上、16.0.0 未満**（Forge 版）、**GuideME**（検証に使用した版: 20.1.7）
-- [Applied Singulo 0.2.2 Beta のファイル一覧](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files)
+- この構成の 0.2.4 は準備中です。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
 ## 命名・ブランチ
 
 - 維持ブランチ: `1.20.1`
-- JAR: `Applied-Singulo-0.2.2-1.20.1F.jar` / `Applied-Singulo-0.2.2-1.20.1N.jar`（`F`: Forge、`N`: NeoForge）
+- JAR: `Applied-Singulo-0.2.4-1.20.1F.jar` / `Applied-Singulo-0.2.4-1.20.1N.jar`（`F`: Forge、`N`: NeoForge）
 
 ## 開発
 
@@ -32,7 +32,7 @@ python3 tools/check_distribution.py --loader forge
 ```
 
 NeoForge は `-Ploader=neoforge` / `--loader neoforge` に置き換えます。同一作業ツリーで異なるloaderのビルドや実行を並行させず、一方のプロセスが終了してから切り替えてください（Gradleの古い出力清掃との競合回避）。
-検証用に別の本体を使う場合だけ各 Gradle コマンドに `-PsinguloJar=/path/Singulo-0.23.0-1.20.1F.jar`
+検証用に別の本体を使う場合だけ各 Gradle コマンドに `-PsinguloJar=/path/Singulo-0.26.0-1.20.1F.jar`
 （NeoForge は末尾N）を追加してください。対象が異なる本体では起動検証できません。
 `runClient` / `runServer` も同じ loader と依存を指定します。依存JARをGitや配布JARに同梱しません。
 上書きJAR・未公開依存を使ったビルドは公開用の検証ではありません。
