@@ -1,8 +1,8 @@
-# 0.2.2
-
-## 0.2.4（Beta）
+# 0.2.4
 
 - Minecraft 1.21.1 / NeoForge で Singulo 0.26.0 に対応。従来のクラフト機能と AE2 の要件は変更していません。
+
+# 0.2.2
 
 - Added compatibility with Singulo 0.23.x.
 - No changes to the crafting feature scope, AE2 requirements, or saved data.
