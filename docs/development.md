@@ -64,3 +64,7 @@ The validation pin is the public CurseForge Singulo 0.22.0 file 9778100 for Mine
 ## Singulo 0.23 compatibility (Applied Singulo 0.2.2)
 
 CI validates against the official CurseForge Singulo 0.23.0 JAR for each supported loader. The runtime range is [0.21.0,0.24.0). Releases still require the maintained-branch CI receipt, exact immutable tags, and the existing CurseForge upload guard.
+
+## Singulo 0.26.0 compatibility (Applied Singulo 0.2.4)
+
+CI validates the SHA-256-pinned public Singulo 0.26.0 JAR (CurseForge file 10158239). The runtime range is exactly [0.26.0]. The release promotes the verified maintained-branch JAR; local override builds and PR artifacts cannot be published.

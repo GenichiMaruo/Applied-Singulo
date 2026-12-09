@@ -9,9 +9,9 @@
     "url": "https://github.com/AppliedEnergistics/GuideME/releases/download/v21.1.1/guideme-21.1.1.jar",
     "sha256": "8803bcfb02241e34217e189841c305e43cb38ccf229af803801fbe8df72e7711"
   },
-  "Singulo-0.23.0-1.21.1N.jar": {
+  "Singulo-0.26.0-1.21.1N.jar": {
     "property": "singuloJar",
-    "url": "https://edge.forgecdn.net/files/9820/237/Singulo-0.23.0-1.21.1N.jar",
-    "sha256": "3587ced0dfd4ec9cf6c879a25f22994947bef97c7617b5ca0b84530317ce88bb"
+    "url": "https://edge.forgecdn.net/files/10158/239/Singulo-0.26.0-1.21.1N.jar",
+    "sha256": "99f01cf93529e57379528e517d8f8c3fb912a660f2abc3ff888b628239a471d6"
   }
 }
