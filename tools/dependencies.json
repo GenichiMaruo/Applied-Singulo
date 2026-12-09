@@ -12,15 +12,13 @@
   "Singulo-0.26.0-1.20.1F.jar": {
     "property": "singuloJar",
     "loader": "forge",
-    "repository": "https://github.com/GenichiMaruo/Singulo.git",
-    "commit": "63daf52eed1e4c6cfcf4e62c0a3a1e4542a4390a",
-    "unreleased": true
+    "url": "https://edge.forgecdn.net/files/10161/321/Singulo-0.26.0-1.20.1F.jar",
+    "sha256": "58fee346a4aa876325daac1534c7a70b012e215f8b86555632484a03f61e8fdd"
   },
   "Singulo-0.26.0-1.20.1N.jar": {
     "property": "singuloJar",
     "loader": "neoforge",
-    "repository": "https://github.com/GenichiMaruo/Singulo.git",
-    "commit": "63daf52eed1e4c6cfcf4e62c0a3a1e4542a4390a",
-    "unreleased": true
+    "url": "https://edge.forgecdn.net/files/10161/331/Singulo-0.26.0-1.20.1N.jar",
+    "sha256": "f27aca87a189d1c784eb855eb1d7cb9f44c87035f8fca8ea501b7e1d7780fc32"
   }
 }
