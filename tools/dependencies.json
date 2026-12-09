@@ -11,8 +11,7 @@
   },
   "Singulo-0.26.0-26.1.2N.jar": {
     "property": "singuloJar",
-    "repository": "https://github.com/GenichiMaruo/Singulo.git",
-    "commit": "dff72162aa750ec8dac81736fbd6c57a1764db10",
-    "unreleased": true
+    "url": "https://edge.forgecdn.net/files/10161/143/Singulo-0.26.0-26.1.2N.jar",
+    "sha256": "e58bcd05eb7a9bb2baa20d7b263598af712dd50e360d86d0e7777575fd10ac5e"
   }
 }
