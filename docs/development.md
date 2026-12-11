@@ -72,4 +72,4 @@ CI validates the SHA-256-pinned public Singulo 0.26.0 JAR (CurseForge file 10158
 
 ## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
 
-Applied Singulo requires exactly Singulo 0.27.0. Integration CI builds Core [PR #127](https://github.com/GenichiMaruo/Singulo/pull/127) from immutable source commit 5bccb08be324a867cfdacf13077c498043d96bf4. The unreleased pin prevents release receipts. When the matching Core files are public, replace each source pin with the official loader-specific CurseForge URL and verified SHA-256, then rerun the integration and production checks. Do not promote PR or local override builds.
+Applied Singulo requires exactly Singulo 0.27.0. Integration CI builds Core [PR #127](https://github.com/GenichiMaruo/Singulo/pull/127) from immutable source commit 51c75531b8c22769261e0d02b921b6a52efdfbfb. The unreleased pin prevents release receipts. When the matching Core files are public, replace each source pin with the official loader-specific CurseForge URL and verified SHA-256, then rerun the integration and production checks. Do not promote PR or local override builds.
