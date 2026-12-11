@@ -35,4 +35,4 @@ Core [PR #123](https://github.com/GenichiMaruo/Singulo/pull/123) head ad6dc4c369
 
 ## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
 
-Applied Singulo requires exactly Singulo 0.27.0. Integration CI builds Core [PR #128](https://github.com/GenichiMaruo/Singulo/pull/128) from immutable source commit 8428c613098f366d590044d0e642b172c7f7058a. The unreleased pin prevents release receipts. When the matching Core files are public, replace each source pin with the official loader-specific CurseForge URL and verified SHA-256, then rerun the integration and production checks. Do not promote PR or local override builds.
+Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public CurseForge JAR for [1.20.1 / Forge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214806) and [1.20.1 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214810) and verifies its SHA-256 against tools/dependencies.json before running the production checks.
