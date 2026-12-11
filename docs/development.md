@@ -31,3 +31,8 @@ CI validates against the official CurseForge Singulo 0.23.0 JAR for each support
 ## Applied Singulo 0.2.4 / Singulo 0.26.0 (pre-release)
 
 Core [PR #123](https://github.com/GenichiMaruo/Singulo/pull/123) head ad6dc4c36986d6937067b8b0e8624fb4aad851a2 and tested merge source 63daf52eed1e4c6cfcf4e62c0a3a1e4542a4390a, [CI run 48264753705](https://github.com/GenichiMaruo/Singulo/actions/runs/48264753705). The source pin is explicitly unreleased, so CI withholds the release receipt. Before publication, replace the source pin with its approved CurseForge JAR URL and SHA-256 for the same loader, then rerun all tests and use only the new maintained-branch receipt. Do not publish any candidate based on the unreleased pin.
+
+
+## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
+
+Applied Singulo requires exactly Singulo 0.27.0. Integration CI builds Core [PR #128](https://github.com/GenichiMaruo/Singulo/pull/128) from immutable source commit 8428c613098f366d590044d0e642b172c7f7058a. The unreleased pin prevents release receipts. When the matching Core files are public, replace each source pin with the official loader-specific CurseForge URL and verified SHA-256, then rerun the integration and production checks. Do not promote PR or local override builds.
