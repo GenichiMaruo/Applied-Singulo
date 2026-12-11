@@ -48,3 +48,8 @@ CI validates against the official CurseForge Singulo 0.23.0 JAR for each support
 ## Applied Singulo 0.2.4 / Singulo 0.26.0 (pre-release)
 
 Core [PR #124](https://github.com/GenichiMaruo/Singulo/pull/124) head 1f3ebcf18f22b819685a46200cc81b40b22c2e66 and tested merge source dff72162aa750ec8dac81736fbd6c57a1764db10, [CI run 48262613785](https://github.com/GenichiMaruo/Singulo/actions/runs/48262613785). The source pin is explicitly unreleased, so CI withholds the release receipt. Before publication, replace the source pin with its approved CurseForge JAR URL and SHA-256 for the same loader, then rerun all tests and use only the new maintained-branch receipt. Do not publish any candidate based on the unreleased pin.
+
+
+## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
+
+Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public CurseForge JAR for [26.1.2 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214840) and verifies its SHA-256 against tools/dependencies.json before running the production checks.
