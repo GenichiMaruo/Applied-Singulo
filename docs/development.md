@@ -68,3 +68,8 @@ CI validates against the official CurseForge Singulo 0.23.0 JAR for each support
 ## Singulo 0.26.0 compatibility (Applied Singulo 0.2.4)
 
 CI validates the SHA-256-pinned public Singulo 0.26.0 JAR (CurseForge file 10158239). The runtime range is exactly [0.26.0]. The release promotes the verified maintained-branch JAR; local override builds and PR artifacts cannot be published.
+
+
+## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
+
+Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public CurseForge JAR for [1.21.1 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214788) and verifies its SHA-256 against tools/dependencies.json before running the production checks.
