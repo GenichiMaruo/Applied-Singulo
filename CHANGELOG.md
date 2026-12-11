@@ -1,3 +1,8 @@
+# 0.2.5
+
+- Support Singulo 0.27.0 on Minecraft 26.1.2 / NeoForge.
+- Existing AE2 requirements, crafting behavior, and saved data are unchanged.
+
 # 0.2.4 (Beta)
 
 - Support Singulo 0.26.0 on Minecraft 26.1.2 / NeoForge. Existing crafting features and AE2 requirements are unchanged.
