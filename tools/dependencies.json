@@ -9,16 +9,16 @@
     "url": "https://github.com/AppliedEnergistics/GuideME/releases/download/v20.1.7/guideme-20.1.7.jar",
     "sha256": "f01612808bbd8ea469de26c1970fe6dfb71f4a1fb78311155342fd048a137e95"
   },
-  "Singulo-0.26.0-1.20.1F.jar": {
+  "Singulo-0.27.0-1.20.1F.jar": {
     "property": "singuloJar",
     "loader": "forge",
-    "url": "https://edge.forgecdn.net/files/10161/321/Singulo-0.26.0-1.20.1F.jar",
-    "sha256": "58fee346a4aa876325daac1534c7a70b012e215f8b86555632484a03f61e8fdd"
+    "url": "https://edge.forgecdn.net/files/10214/806/Singulo-0.27.0-1.20.1F.jar",
+    "sha256": "adad4a460ad337c5d7d9e6c9ea0c2044cbdbb92a1265388fc618d60c2a3cae4f"
   },
-  "Singulo-0.26.0-1.20.1N.jar": {
+  "Singulo-0.27.0-1.20.1N.jar": {
     "property": "singuloJar",
     "loader": "neoforge",
-    "url": "https://edge.forgecdn.net/files/10161/331/Singulo-0.26.0-1.20.1N.jar",
-    "sha256": "f27aca87a189d1c784eb855eb1d7cb9f44c87035f8fca8ea501b7e1d7780fc32"
+    "url": "https://edge.forgecdn.net/files/10214/810/Singulo-0.27.0-1.20.1N.jar",
+    "sha256": "81b2e142acf6696e7501ecfc5d4adeb85d4c9a2ca15b74d6cc9227990aa6df23"
   }
 }
