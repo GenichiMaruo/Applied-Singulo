@@ -36,3 +36,7 @@ Core [PR #123](https://github.com/GenichiMaruo/Singulo/pull/123) head ad6dc4c369
 ## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
 
 Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public CurseForge JAR for [1.20.1 / Forge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214806) and [1.20.1 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214810) and verifies its SHA-256 against tools/dependencies.json before running the production checks.
+
+## Applied Singulo 0.2.6 / Singulo 0.28.0
+
+This version requires exactly Singulo 0.28.0. Integration CI downloads the public Core JAR for [1.20.1 Forge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286285) and [1.20.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286307) and verifies the SHA-256 in tools/dependencies.json for the selected loader before building and running GameTests. A release still requires the exact maintained-branch CI receipt. Use the existing -PsinguloJar override only for local experiments; override builds and PR artifacts cannot be published.
