@@ -76,4 +76,4 @@ Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public 
 
 ## Applied Singulo 0.2.6 / Singulo 0.28.0
 
-This version targets exactly Singulo 0.28.0. For local compatibility testing, supply the verified candidate for the matching Minecraft version and loader through the existing -PsinguloJar override. Such builds are not publication artifacts. Until the core JAR is generally available, its manifest entry deliberately stays pending without a URL or hash. Obtain the approved official CurseForge download, match its SHA-256 against the verified candidate, replace the pending entry, and rerun normal CI before any release preparation.
+This version requires exactly Singulo 0.28.0. Integration CI downloads the public [1.21.1 NeoForge Core JAR](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256) and verifies the SHA-256 in tools/dependencies.json before building and running GameTests. The release still requires the exact maintained-branch CI receipt. For local experiments, use the existing -PsinguloJar override; override builds and PR artifacts are not publication inputs.
