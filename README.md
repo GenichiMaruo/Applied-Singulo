@@ -12,7 +12,7 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 ## 必須環境
 
 - Minecraft **26.1.2** / NeoForge **26.1.2.126+** / Java **25**
-- **Singulo 0.28.0**（Minecraft とローダーが一致するもの）
+- **Singulo 0.28.0**（Minecraft とローダーが一致するもの）：[本体ファイル一覧](https://www.curseforge.com/minecraft/mc-mods/singulo/files)（[NeoForge版](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286317)）
 - **AE2 26.1.13-beta 以上、26.2 未満**、**GuideME**（検証に使用した版: 26.1.14-beta）
 - この構成の 0.2.6 は準備中です。Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
@@ -30,7 +30,7 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 python3 tools/check_distribution.py # 配布 JAR 検査
 ```
 
-Singulo 0.28.0 の正式な依存先は、対応する公式配布 JAR とハッシュを確認してから設定します。AE2 と GuideME は公式 URL と SHA-256 で取得・検証します。依存 JAR は同梱しません。
+Singulo 0.28.0 本体は、公式配布 JAR の URL と SHA-256 を固定しています。AE2 と GuideME は公式 URL と SHA-256 で取得・検証します。依存 JAR は同梱しません。
 
 手元でビルドした Singulo などを試すときは `-PsinguloJar=/path/Singulo.jar`（`-Pae2Jar` / `-PguideMeJar` も同様）で上書きできます。上書きした JAR はハッシュ検査されないため、公開前の検証には使わないでください。サーバーは `runServer`。初回 EULA は利用者が確認してください。
 

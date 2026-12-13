@@ -11,7 +11,7 @@
   },
   "Singulo-0.28.0-26.1.2N.jar": {
     "property": "singuloJar",
-    "pending": true,
-    "unreleased": true
+    "url": "https://mediafilez.forgecdn.net/files/10286/317/Singulo-0.28.0-26.1.2N.jar",
+    "sha256": "b3ac8895fac337d334a34b63febac10f386888c5b9abbd72a717d0516f99d757"
   }
 }
