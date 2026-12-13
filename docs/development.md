@@ -73,3 +73,7 @@ CI validates the SHA-256-pinned public Singulo 0.26.0 JAR (CurseForge file 10158
 ## Applied Singulo 0.2.5 / Singulo 0.27.0 (pre-release)
 
 Applied Singulo requires exactly Singulo 0.27.0. Integration CI uses the public CurseForge JAR for [1.21.1 / NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10214788) and verifies its SHA-256 against tools/dependencies.json before running the production checks.
+
+## Applied Singulo 0.2.6 / Singulo 0.28.0
+
+This version requires exactly Singulo 0.28.0. Integration CI downloads the public [1.21.1 NeoForge Core JAR](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256) and verifies the SHA-256 in tools/dependencies.json before building and running GameTests. The release still requires the exact maintained-branch CI receipt. For local experiments, use the existing -PsinguloJar override; override builds and PR artifacts are not publication inputs.
