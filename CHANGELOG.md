@@ -1,3 +1,8 @@
+# 0.2.6
+
+- Target Singulo 0.28.0 on Minecraft 26.1.2 / NeoForge.
+- No change to the Android ME Interface, item/fluid crafting behavior, or AE2 requirements.
+
 # 0.2.5
 
 - Support Singulo 0.27.0 on Minecraft 26.1.2 / NeoForge.
