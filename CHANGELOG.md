@@ -1,3 +1,7 @@
+# 0.2.7
+
+- Target Singulo 0.30.0 on Minecraft 26.1.2 / NeoForge.
+
 # 0.2.6
 
 - Target Singulo 0.28.0 on Minecraft 26.1.2 / NeoForge.

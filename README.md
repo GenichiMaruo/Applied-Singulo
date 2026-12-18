@@ -1,3 +1,7 @@
+> **Applied Singulo 0.2.7 Beta** は Minecraft 26.1.2（NeoForge）の Singulo 0.30.0 対応版です。Singulo 0.28.0 には Applied Singulo 0.2.6 を使用してください。
+>
+> This build targets Singulo 0.30.0 on Minecraft 26.1.2 (NeoForge). Use Applied Singulo 0.2.6 with Singulo 0.28.0.
+
 > Applied Singulo 0.2.6 Beta (development) / Minecraft 26.1.2 / Singulo 0.28.0.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
@@ -14,7 +18,7 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 - Minecraft **26.1.2** / NeoForge **26.1.2.126+** / Java **25**
 - **Singulo 0.28.0**（Minecraft とローダーが一致するもの）：[本体ファイル一覧](https://www.curseforge.com/minecraft/mc-mods/singulo/files)（[NeoForge版](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286317)）
 - **AE2 26.1.13-beta 以上、26.2 未満**、**GuideME**（検証に使用した版: 26.1.14-beta）
-- この構成の 0.2.6 は準備中です。Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
+- Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
 ## 命名・ブランチ
 
