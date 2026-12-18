@@ -1,12 +1,16 @@
+> **Applied Singulo 0.2.7 Beta** は Minecraft 1.21.1（NeoForge）の Singulo 0.30.0 対応版です。Singulo 0.28.0 には Applied Singulo 0.2.6 を使用してください。
+>
+> This build targets Singulo 0.30.0 on Minecraft 1.21.1 (NeoForge). Use Applied Singulo 0.2.6 with Singulo 0.28.0.
+
 # Applied Singulo
 
 Singulo のアンドロイド自動化と Applied Energistics 2（AE2）の ME ネットワークをつなぐアドオンです。アンドロイドMEインターフェースを作業指令台に接続すると、ME端末から対応する作業台レシピを注文できます。材料は注文ごとに分けて管理し、完成品をMEネットワークへ戻します。
 
 Applied Singulo connects Singulo's androids to Applied Energistics 2 (AE2) autocrafting. Link an Android ME Interface to a work order station to order supported crafting-table recipes from an ME terminal. Materials are kept separate by order, and finished items return to the ME network.
 
-Applied Singulo **0.2.6** は Minecraft **1.21.1 / NeoForge** の **Singulo 0.28.0** 対応版です。この版は準備中です。[Singulo 0.28.0 本体](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256)は公開されています。Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。
+Applied Singulo **0.2.6** は Minecraft **1.21.1 / NeoForge** の **Singulo 0.28.0** 対応版です。[Singulo 0.28.0 本体](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256)は公開されています。Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。
 
-Applied Singulo **0.2.6** targets **Singulo 0.28.0** on **Minecraft 1.21.1 / NeoForge** and is in preparation. The [Singulo 0.28.0 Core file](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256) is already public. For Singulo 0.27.0, keep Applied Singulo 0.2.5. See the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) for published builds. The table below lists historical 0.2.0 files.
+Applied Singulo **0.2.6** targets **Singulo 0.28.0** on **Minecraft 1.21.1 / NeoForge**. The [Singulo 0.28.0 Core file](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286256) is already public. For Singulo 0.27.0, keep Applied Singulo 0.2.5. See the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) for published builds. The table below lists historical 0.2.0 files.
 
 ## 導入 / Installation
 
