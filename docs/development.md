@@ -1,3 +1,7 @@
+## Applied Singulo 0.2.7 / Singulo 0.30.0
+
+Integration tests must use the exact matching public Singulo 0.30.0 JAR, verified against the pinned SHA-256 in `tools/dependencies.json`. The `-PsinguloJar` override remains for local candidate testing only and does not qualify an artifact for publication.
+
 > このブランチは1.20.1移植用です。以下の1.21.1の記録は元実装の履歴として残しています。
 > 現在のローダー、JAR、依存、検証状況は [移植記録](0.1.0/port-1.20.1.md) と README が優先です。
 
