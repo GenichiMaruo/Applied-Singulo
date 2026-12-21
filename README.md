@@ -1,6 +1,6 @@
-> **Applied Singulo 0.2.7 Beta** は Minecraft 1.21.1（NeoForge）の Singulo 0.30.0 対応版です。Singulo 0.28.0 には Applied Singulo 0.2.6 を使用してください。
+> **Applied Singulo 0.2.8 Beta** は Minecraft 1.21.1（NeoForge）の Singulo 0.30.x 対応版です。Singulo 0.28.0 には Applied Singulo 0.2.6 を使用してください。
 >
-> This build targets Singulo 0.30.0 on Minecraft 1.21.1 (NeoForge). Use Applied Singulo 0.2.6 with Singulo 0.28.0.
+> This build supports Singulo 0.30.x on Minecraft 1.21.1 (NeoForge). Use Applied Singulo 0.2.6 with Singulo 0.28.0.
 
 # Applied Singulo
 

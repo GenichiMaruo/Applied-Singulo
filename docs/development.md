@@ -1,3 +1,7 @@
+## Applied Singulo 0.2.8 / Singulo 0.30.x
+
+The runtime dependency is `[0.30.0,0.31.0)`. The canonical build and release receipt still use the existing, SHA-256-pinned public Singulo 0.30.0 dependency. The same hosted job also runs the full GameTests against the matching, independently hash-verified public Singulo 0.30.1 file; the patch test does not produce a publication artifact. A successful job requires both runs and verifies the Core version actually loaded in each.
+
 ## Applied Singulo 0.2.7 / Singulo 0.30.0
 
 Integration tests must use the exact matching public Singulo 0.30.0 JAR, verified against the pinned SHA-256 in `tools/dependencies.json`. The `-PsinguloJar` override remains for local candidate testing only and does not qualify an artifact for publication.

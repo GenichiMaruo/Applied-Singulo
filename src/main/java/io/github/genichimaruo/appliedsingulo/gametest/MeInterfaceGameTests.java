@@ -38,6 +38,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.ChestBlockEntity;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
@@ -51,6 +52,8 @@ public final class MeInterfaceGameTests {
 
     @GameTest(template = "empty")
     public static void partialOverflowRefundNeverDuplicates(GameTestHelper h) {
+        var version = ModList.get().getModContainerById("singulo").orElseThrow().getModInfo().getVersion();
+        System.out.println("Applied GameTests using Singulo " + version);
         var q = new AndroidOrderQueue(() -> { });
         for (int i = 0; i < AndroidOrderQueue.OUTPUT_SLOTS; i++)
             q.outputBuffer().setStackInSlot(i, new ItemStack(Items.STONE, i == 0 ? 60 : 64));
