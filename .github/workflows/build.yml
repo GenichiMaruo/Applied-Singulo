@@ -36,6 +36,7 @@ jobs:
           python3 tools/check_distribution.py --loader ${{ matrix.loader }}
           bash gradlew --no-daemon runGameTestServer -Ploader=${{ matrix.loader }} 2>&1 | tee build/${{ matrix.loader }}/integration-gametest.log
           python3 tools/check_gametest_log.py build/${{ matrix.loader }}/integration-gametest.log
+          grep -m 1 -E 'Applied GameTests using Singulo 0\.30\.0
           python3 tools/check_gametest_world.py --loader ${{ matrix.loader }}
           if python3 -c "import json,sys; p=json.load(open('tools/dependencies.json')); sys.exit(any(v.get('unreleased') or v.get('pending_public') for v in p.values() if v.get('loader','${{ matrix.loader }}')=='${{ matrix.loader }}'))"; then
             python3 tools/prepare_release.py --loader ${{ matrix.loader }}
@@ -54,3 +55,44 @@ jobs:
             build/${{ matrix.loader }}/gametest/applied-singulo-flat-*/level.dat
             build/${{ matrix.loader }}/release-manifest.json
           if-no-files-found: error
+ build/${{ matrix.loader }}/integration-gametest.log
+          python3 tools/check_gametest_world.py --loader ${{ matrix.loader }}
+          if python3 -c "import json,sys; p=json.load(open('tools/dependencies.json')); sys.exit(any(v.get('unreleased') or v.get('pending_public') for v in p.values() if v.get('loader','${{ matrix.loader }}')=='${{ matrix.loader }}'))"; then
+            python3 tools/prepare_release.py --loader ${{ matrix.loader }}
+          else
+            echo 'Release receipt skipped: dependency general-public gate remains closed'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: applied-singulo-1.20.1-${{ matrix.loader }}-development
+          path: |
+            build/${{ matrix.loader }}/libs/Applied-Singulo-*.jar
+            build/${{ matrix.loader }}/integration-gametest.log
+            build/${{ matrix.loader }}/gametest/logs/latest.log
+            build/${{ matrix.loader }}/gametest/server.properties
+            build/${{ matrix.loader }}/gametest/applied-singulo-flat-*/level.dat
+            build/${{ matrix.loader }}/release-manifest.json
+          if-no-files-found: error
+      - name: Verify compatibility with the pinned Singulo 0.30.1 patch
+        shell: bash
+        run: |
+          # The canonical release artifact above belongs to the unchanged 0.30.0 pins.
+          # This step must also pass for the workflow to be eligible for release.
+          set -euo pipefail
+          case "${{ matrix.loader }}" in
+            forge) patch_name=Singulo-0.30.1-1.20.1F.jar; file_tail=129; patch_sha=47d2972c1ec99cfc06467406e6dd249ba9947ef8df2fcb5bd76e48d0d457058a ;;
+            neoforge) patch_name=Singulo-0.30.1-1.20.1N.jar; file_tail=135; patch_sha=86d4ceeb0fb71657ad0a2f88068305476e006f005d6c22a8ac0bebc3b3e888fa ;;
+            *) exit 2 ;;
+          esac
+          patch_jar="$RUNNER_TEMP/$patch_name"
+          patch_log="$RUNNER_TEMP/applied-singulo-0.30.1-gametest.log"
+          curl --fail --location --silent --show-error --retry 2 --max-time 120 \
+            --proto "=https" --proto-redir "=https" --output "$patch_jar" \
+            "https://edge.forgecdn.net/files/10497/$file_tail/$patch_name"
+          printf '%s  %s\n' "$patch_sha" "$patch_jar" | sha256sum --check --strict
+          mv -- build/${{ matrix.loader }}/gametest "$RUNNER_TEMP/applied-singulo-canonical-gametest"
+          bash gradlew --no-daemon runGameTestServer -Ploader=${{ matrix.loader }} -PsinguloJar="$patch_jar" 2>&1 | tee "$patch_log"
+          python3 tools/check_gametest_log.py "$patch_log"
+          grep -m 1 -E 'Applied GameTests using Singulo 0\.30\.1$' "$patch_log"
+          python3 tools/check_gametest_world.py --loader ${{ matrix.loader }}
