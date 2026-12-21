@@ -1,3 +1,8 @@
+# 0.2.8
+
+- Support Singulo 0.30.x, including 0.30.0 and 0.30.1, on Minecraft 1.21.1 / NeoForge.
+- No change to the Android ME Interface, crafting behavior, or AE2 requirements.
+
 # 0.2.7
 
 - Target Singulo 0.30.0 on Minecraft 1.21.1 / NeoForge.
