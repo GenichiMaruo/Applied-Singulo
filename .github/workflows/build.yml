@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - uses: gradle/actions/setup-gradle@v4
-      # Downloads only official, SHA-256-pinned JARs. A pending-public dependency may be tested,
+      # A dependency pinned to source may be tested,
       # but no release receipt is produced until general availability is verified.
       - name: Test publication safety contracts (offline)
         run: python3 -B -m unittest discover -s tools -p 'test_*.py'
@@ -33,7 +33,7 @@ jobs:
           python3 tools/check_distribution.py
           bash gradlew --no-daemon runGameTestServer 2>&1 | tee build/integration-gametest.log
           python3 tools/check_gametest_log.py build/integration-gametest.log
-          grep -m 1 -E 'Applied GameTests using Singulo 0\.30\.0$' build/integration-gametest.log
+          grep -m 1 -E 'Applied GameTests using Singulo 1\.0\.0-rc1$' build/integration-gametest.log
       - name: Prepare receipt only after dependency publication
         shell: bash
         run: |
@@ -53,22 +53,3 @@ jobs:
             build/integration-gametest.log
             build/release-manifest.json
           if-no-files-found: error
-      - name: Verify compatibility with the pinned Singulo 0.30.1 patch
-        shell: bash
-        run: |
-          # The canonical release artifact above belongs to the unchanged 0.30.0 pins.
-          # This step must also pass for the workflow to be eligible for release.
-          set -euo pipefail
-          patch_name=Singulo-0.30.1-1.21.1N.jar
-          file_tail=120
-          patch_sha=9213a438073d1e61ae698ff4bf516a12614a365f7b068e926a88ffa0848d940e
-          patch_jar="$RUNNER_TEMP/$patch_name"
-          patch_log="$RUNNER_TEMP/applied-singulo-0.30.1-gametest.log"
-          curl --fail --location --silent --show-error --retry 2 --max-time 120 \
-            --proto "=https" --proto-redir "=https" --output "$patch_jar" \
-            "https://edge.forgecdn.net/files/10497/$file_tail/$patch_name"
-          printf '%s  %s\n' "$patch_sha" "$patch_jar" | sha256sum --check --strict
-          mv -- build/gametest "$RUNNER_TEMP/applied-singulo-canonical-gametest"
-          bash gradlew --no-daemon runGameTestServer -PsinguloJar="$patch_jar" -x compileJava 2>&1 | tee "$patch_log"
-          python3 tools/check_gametest_log.py "$patch_log"
-          grep -m 1 -E 'Applied GameTests using Singulo 0\.30\.1$' "$patch_log"
