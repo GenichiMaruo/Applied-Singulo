@@ -1,8 +1,8 @@
-> **Applied Singulo 0.2.8 Beta** は Minecraft 26.1.2（NeoForge）の Singulo 0.30.x 対応版です。Singulo 0.28.0 には Applied Singulo 0.2.6 を使用してください。
+> **Applied Singulo 0.3.0 Beta**（Minecraft 26.1.2 / NeoForge）は Singulo 1.0.0-rc1 専用です。Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
 >
-> This build supports Singulo 0.30.x on Minecraft 26.1.2 (NeoForge). Use Applied Singulo 0.2.6 with Singulo 0.28.0.
-
-> Applied Singulo 0.2.6 Beta (development) / Minecraft 26.1.2 / Singulo 0.28.0.
+> Download Singulo for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565206).
+>
+> Requires Singulo 1.0.0-rc1 on Minecraft 26.1.2 / NeoForge. Keep Applied Singulo 0.2.8 for Singulo 0.30.x. The final 1.0.0 release is unverified.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
 
@@ -16,14 +16,14 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 ## 必須環境
 
 - Minecraft **26.1.2** / NeoForge **26.1.2.126+** / Java **25**
-- **Singulo 0.28.0**（Minecraft とローダーが一致するもの）：[本体ファイル一覧](https://www.curseforge.com/minecraft/mc-mods/singulo/files)（[NeoForge版](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10286317)）
+- **Singulo 1.0.0-rc1**（Minecraft とローダーが一致するもの）
 - **AE2 26.1.13-beta 以上、26.2 未満**、**GuideME**（検証に使用した版: 26.1.14-beta）
 - Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
 ## 命名・ブランチ
 
 - 維持ブランチ: `26.1.2`
-- JAR: `Applied-Singulo-0.2.6-26.1.2N.jar`（`N`: NeoForge）
+- JAR: `Applied-Singulo-0.3.0-26.1.2N.jar`（`N`: NeoForge）
 
 ## 開発
 
@@ -34,7 +34,7 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 python3 tools/check_distribution.py # 配布 JAR 検査
 ```
 
-Singulo 0.28.0 本体は、公式配布 JAR の URL と SHA-256 を固定しています。AE2 と GuideME は公式 URL と SHA-256 で取得・検証します。依存 JAR は同梱しません。
+本体は `tools/dependencies.json` に固定した公式配布 URL から取得し、SHA-256 を照合します。依存 JAR は同梱しません。
 
 手元でビルドした Singulo などを試すときは `-PsinguloJar=/path/Singulo.jar`（`-Pae2Jar` / `-PguideMeJar` も同様）で上書きできます。上書きした JAR はハッシュ検査されないため、公開前の検証には使わないでください。サーバーは `runServer`。初回 EULA は利用者が確認してください。
 
