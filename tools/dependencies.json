@@ -9,9 +9,10 @@
     "sha256": "28887ce18eddd4107722899248ae36cea31fba4696522563703ecf093a42b4a3",
     "property": "guideMeJar"
   },
-  "Singulo-0.30.0-26.1.2N.jar": {
+  "Singulo-1.0.0-rc1-26.1.2N.jar": {
     "property": "singuloJar",
-    "url": "https://edge.forgecdn.net/files/10403/846/Singulo-0.30.0-26.1.2N.jar",
-    "sha256": "974836084c88c993b0cf6ec80b44d7979eda8c8c8f142b560abb833dab21d98a"
+    "unreleased": true,
+    "repository": "https://github.com/GenichiMaruo/Singulo.git",
+    "commit": "a2ca532cd5e2c7f5b0f0cdeb9743b7867a804670"
   }
 }
