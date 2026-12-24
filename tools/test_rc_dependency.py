@@ -22,10 +22,11 @@ class CoreDependencyTest(unittest.TestCase):
             name = f"Singulo-1.0.0-rc1-{minecraft}{suffix}.jar"
             pin = core[name]
             self.assertEqual(pin.get("loader", "neoforge"), loader)
-            if "commit" in pin:
-                self.assertIs(pin["unreleased"], True)
-                self.assertRegex(pin["commit"], r"^[0-9a-f]{40}$")
-            else:
-                self.assertTrue(pin["url"].startswith("https://edge.forgecdn.net/files/"))
-                self.assertTrue(pin["url"].endswith("/" + name))
-                self.assertRegex(pin["sha256"], r"^[0-9a-f]{64}$")
+            self.assertFalse({"commit", "unreleased", "pending", "pending_public"} & pin.keys())
+            self.assertTrue(pin["url"].startswith("https://edge.forgecdn.net/files/"))
+            self.assertTrue(pin["url"].endswith("/" + name))
+            self.assertRegex(pin["sha256"], r"^[0-9a-f]{64}$")
+            file_id = "".join(pin["url"].split("/")[-3:-1])
+            notes = ROOT / "docs/curseforge" / f"changelog-{props['mod_version']}.md"
+            self.assertIn("Requires Singulo 1.0.0-rc1", notes.read_text())
+            self.assertIn(f"https://www.curseforge.com/minecraft/mc-mods/singulo/files/{file_id})", notes.read_text())

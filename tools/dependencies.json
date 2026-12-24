@@ -11,8 +11,7 @@
   },
   "Singulo-1.0.0-rc1-1.21.1N.jar": {
     "property": "singuloJar",
-    "unreleased": true,
-    "repository": "https://github.com/GenichiMaruo/Singulo.git",
-    "commit": "4e8668068ffd65638f2040780277878b46b574ab"
+    "url": "https://edge.forgecdn.net/files/10565/150/Singulo-1.0.0-rc1-1.21.1N.jar",
+    "sha256": "6853b17ddcd5782c2f5cff2da8c6b9ea59341fd55046ad510fc4c36492587ba2"
   }
 }

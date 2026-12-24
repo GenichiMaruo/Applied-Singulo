@@ -1,5 +1,7 @@
 > **Applied Singulo 0.3.0 Beta**（Minecraft 1.21.1 / NeoForge）は Singulo 1.0.0-rc1 専用です。Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
 >
+> Download Singulo for [1.21.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565150).
+>
 > Requires Singulo 1.0.0-rc1 on Minecraft 1.21.1 / NeoForge. Keep Applied Singulo 0.2.8 for Singulo 0.30.x. The final 1.0.0 release is unverified.
 
 # Applied Singulo
@@ -46,7 +48,7 @@ For eligible crafting-table recipes, AE2 fluid storage can supply the ingredient
 python3 tools/check_distribution.py # 配布 JAR 検査
 ```
 
-開発用の本体は `tools/dependencies.json` のコミットからビルドします。公開時には公式配布 JAR の URL と SHA-256 を固定して再検証します。依存 JAR は同梱しません。
+本体は `tools/dependencies.json` に固定した公式配布 URL から取得し、SHA-256 を照合します。依存 JAR は同梱しません。
 
 手元でビルドした Singulo などを試すときは `-PsinguloJar=/path/Singulo.jar`（`-Pae2Jar` / `-PguideMeJar` も同様）で上書きできます。上書きした JAR はハッシュ検査されないため、公開前の検証には使わないでください。サーバーは `runServer`。初回 EULA は利用者が確認してください。
 

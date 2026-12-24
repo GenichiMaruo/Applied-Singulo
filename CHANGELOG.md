@@ -1,7 +1,7 @@
 # 0.3.0
 
-- Requires Singulo 1.0.0-rc1 on Minecraft 1.21.1 / NeoForge. Match the loader when installing both files.
-- Keep Applied Singulo 0.2.8 for Singulo 0.30.x. Compatibility with the final Singulo 1.0.0 release has not been verified.
+- Requires Singulo 1.0.0-rc1 on Minecraft 1.21.1 / NeoForge. Download the matching Core file for [1.21.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565150).
+- Keep Singulo 0.30.x and Applied Singulo 0.2.8 together in a separate profile. Compatibility with the final Singulo 1.0.0 release has not been verified.
 - AE2 requirements and Android ME Interface recipes are unchanged.
 
 # 0.2.8
