@@ -1,3 +1,8 @@
+## Applied Singulo 0.3.0 / Singulo 1.0.0-rc1
+
+The exact dependency is `[1.0.0-rc1]`. GameTests must report that version at runtime.
+CI verifies the public CurseForge downloads for [1.20.1 Forge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565170) or [1.20.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565187) against the pinned SHA-256 values. Only maintained-branch CI artifacts are eligible for promotion. Keep the 0.2.8 tags for 0.30.x.
+
 ## Applied Singulo 0.2.8 / Singulo 0.30.x
 
 The runtime dependency is `[0.30.0,0.31.0)`. The canonical build and release receipt still use the existing, SHA-256-pinned public Singulo 0.30.0 dependency. The same hosted job also runs the full GameTests against the matching, independently hash-verified public Singulo 0.30.1 file; the patch test does not produce a publication artifact. A successful job requires both runs and verifies the Core version actually loaded in each.
