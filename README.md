@@ -1,8 +1,8 @@
-> **Applied Singulo 0.3.0 Beta**（Minecraft 26.1.2 / NeoForge）は Singulo 1.0.0-rc1 専用です。Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
+> **Applied Singulo 0.3.1 Beta**（Minecraft 26.1.2 / NeoForge）は Singulo 1.0.0-rc2 専用です。Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
 >
-> Download Singulo for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10565206).
+> Download Singulo for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10620162).
 >
-> Requires Singulo 1.0.0-rc1 on Minecraft 26.1.2 / NeoForge. Keep Applied Singulo 0.2.8 for Singulo 0.30.x. The final 1.0.0 release is unverified.
+> Requires Singulo 1.0.0-rc2 on Minecraft 26.1.2 / NeoForge. Keep Applied Singulo 0.2.8 for Singulo 0.30.x. The final 1.0.0 release is unverified.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
 
@@ -16,14 +16,14 @@ ME ケーブルに直接つなぐ「アンドロイドMEインターフェース
 ## 必須環境
 
 - Minecraft **26.1.2** / NeoForge **26.1.2.126+** / Java **25**
-- **Singulo 1.0.0-rc1**（Minecraft とローダーが一致するもの）
+- **Singulo 1.0.0-rc2**（Minecraft とローダーが一致するもの）
 - **AE2 26.1.13-beta 以上、26.2 未満**、**GuideME**（検証に使用した版: 26.1.14-beta）
 - Singulo 0.27.0 には Applied Singulo 0.2.5 を使用してください。公開済みのファイルは [CurseForge](https://www.curseforge.com/minecraft/mc-mods/applied-singulo/files) で確認してください。
 
 ## 命名・ブランチ
 
 - 維持ブランチ: `26.1.2`
-- JAR: `Applied-Singulo-0.3.0-26.1.2N.jar`（`N`: NeoForge）
+- JAR: `Applied-Singulo-0.3.1-26.1.2N.jar`（`N`: NeoForge）
 
 ## 開発
 

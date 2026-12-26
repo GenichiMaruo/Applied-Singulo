@@ -33,7 +33,7 @@ jobs:
           python3 tools/check_distribution.py
           bash gradlew --no-daemon runGameTestServer 2>&1 | tee build/integration-gametest.log
           python3 tools/check_gametest_log.py build/integration-gametest.log
-          grep -m 1 -E 'Applied GameTests using Singulo 1\.0\.0-rc1$' build/integration-gametest.log
+          grep -m 1 -E 'Applied GameTests using Singulo 1\.0\.0-rc2$' build/integration-gametest.log
       - name: Prepare receipt only after dependency publication
         shell: bash
         run: |
