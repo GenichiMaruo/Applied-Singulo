@@ -9,9 +9,9 @@
     "sha256": "28887ce18eddd4107722899248ae36cea31fba4696522563703ecf093a42b4a3",
     "property": "guideMeJar"
   },
-  "Singulo-1.0.0-rc1-26.1.2N.jar": {
+  "Singulo-1.0.0-rc2-26.1.2N.jar": {
     "property": "singuloJar",
-    "url": "https://edge.forgecdn.net/files/10565/206/Singulo-1.0.0-rc1-26.1.2N.jar",
-    "sha256": "871266c154ba9a7cd96ef3390c7e7835bdd93aa46ac9e8d4e72fa6275af921b3"
+    "url": "https://edge.forgecdn.net/files/10620/162/Singulo-1.0.0-rc2-26.1.2N.jar",
+    "sha256": "03c4b04bfe6bfa6616dff5bcc6f0baaef64cbc4bea27a159f78784fb3e69fda4"
   }
 }
