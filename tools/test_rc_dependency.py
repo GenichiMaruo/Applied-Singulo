@@ -10,7 +10,7 @@ class CoreDependencyTest(unittest.TestCase):
     def test_exact_rc_per_loader(self):
         props = dict(line.split("=", 1) for line in (ROOT / "gradle.properties").read_text().splitlines()
                      if "=" in line and not line.startswith("#"))
-        self.assertEqual(props["singulo_version_range"], "[1.0.0-rc2]")
+        self.assertEqual(props["singulo_version_range"], "[1.0.0-rc3]")
         minecraft = props["minecraft_version"]
         pins = json.loads((ROOT / "tools/dependencies.json").read_text())
         core = {name: pin for name, pin in pins.items() if pin["property"] == "singuloJar"}
@@ -19,7 +19,7 @@ class CoreDependencyTest(unittest.TestCase):
             loaders["F"] = "forge"
         self.assertEqual(len(core), len(loaders))
         for suffix, loader in loaders.items():
-            name = f"Singulo-1.0.0-rc2-{minecraft}{suffix}.jar"
+            name = f"Singulo-1.0.0-rc3-{minecraft}{suffix}.jar"
             pin = core[name]
             self.assertEqual(pin.get("loader", "neoforge"), loader)
             self.assertFalse({"commit", "unreleased", "pending", "pending_public"} & pin.keys())
@@ -31,5 +31,5 @@ class CoreDependencyTest(unittest.TestCase):
             self.assertRegex(suffix, r"^[0-9]{1,3}$")
             file_id = prefix + suffix.zfill(3)
             notes = ROOT / "docs/curseforge" / f"changelog-{props['mod_version']}.md"
-            self.assertIn("Requires Singulo 1.0.0-rc2", notes.read_text())
+            self.assertIn("Requires Singulo 1.0.0-rc3", notes.read_text())
             self.assertIn(f"https://www.curseforge.com/minecraft/mc-mods/singulo/files/{file_id})", notes.read_text())
