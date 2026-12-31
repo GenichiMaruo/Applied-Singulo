@@ -1,3 +1,8 @@
+## Applied Singulo 0.3.3 / Singulo 1.0.0
+
+The exact dependency is `[1.0.0]`. GameTests must report that version at runtime.
+CI verifies the public CurseForge downloads for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10772504) against the pinned SHA-256 values. Only maintained-branch CI artifacts are eligible for promotion. Keep the 0.2.8 tags for 0.30.x.
+
 ## Applied Singulo 0.3.2 / Singulo 1.0.0-rc3
 
 The exact dependency is `[1.0.0-rc3]`. GameTests must report that version at runtime.
