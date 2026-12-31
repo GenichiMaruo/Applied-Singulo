@@ -1,8 +1,8 @@
-> **Applied Singulo 0.3.2 Beta**（Minecraft 26.1.2 / NeoForge）は Singulo 1.0.0-rc3 専用です。Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
+> **Applied Singulo 0.3.3 Beta**（Minecraft 26.1.2 / NeoForge）は Singulo 1.0.0 専用です。Singulo 1.0.0-rc3 には 0.3.2、Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
 >
-> Download Singulo for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10682681).
+> Download Singulo for [26.1.2 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10772504).
 >
-> Requires Singulo 1.0.0-rc3 on Minecraft 26.1.2 / NeoForge. Keep Applied Singulo 0.2.8 for Singulo 0.30.x. The final 1.0.0 release is unverified.
+> Requires Singulo 1.0.0 on Minecraft 26.1.2 / NeoForge. Use Applied Singulo 0.3.2 for Singulo 1.0.0-rc3 or 0.2.8 for Singulo 0.30.x.
 
 AE2 can offer liquid inputs for supported Android workbench recipes. An android needs a tank upgrade. Orders keep their private material custody; machine processing and liquid main products are not exported.
 
