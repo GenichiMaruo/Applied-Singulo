@@ -1,8 +1,8 @@
-> **Applied Singulo 0.3.3 Beta**（Minecraft 1.21.1 / NeoForge）は Singulo 1.0.0 専用です。Singulo 1.0.0-rc3 には 0.3.2、Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
+> **Applied Singulo 0.3.4 Beta**（Minecraft 1.21.1 / NeoForge）は Singulo 1.0.x 正式版向けです。Singulo 1.0.0-rc3 には 0.3.2、Singulo 0.30.x には Applied Singulo 0.2.8 を使用してください。
 >
-> Download Singulo for [1.21.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10772454).
+> Singulo 1.0.0 (minimum) for [1.21.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10772454).
 >
-> Requires Singulo 1.0.0 on Minecraft 1.21.1 / NeoForge. Use Applied Singulo 0.3.2 for Singulo 1.0.0-rc3 or 0.2.8 for Singulo 0.30.x.
+> Requires Singulo 1.0.x on Minecraft 1.21.1 / NeoForge. Use Applied Singulo 0.3.2 for Singulo 1.0.0-rc3 or 0.2.8 for Singulo 0.30.x.
 
 # Applied Singulo
 
