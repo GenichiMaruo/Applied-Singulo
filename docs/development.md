@@ -1,3 +1,9 @@
+## Applied Singulo 0.3.4 / Singulo 1.0.x
+
+The loader range `[1.0.0,1.1.0-alpha)` accepts 1.0.x patches, excludes 1.0.0 release candidates and stops before 1.1.0 alpha, beta and RC builds. This is not a guarantee for future patches or prereleases.
+For future releases, keep the runtime range open to patches within the same major.minor line unless a known incompatibility requires otherwise. Keep exact SHA-256 pins for verification separate and reassess compatibility at each minor or major update. The build and GameTests stay pinned to Singulo 1.0.0 (the minimum).
+CI verifies the public CurseForge downloads for [1.21.1 NeoForge](https://www.curseforge.com/minecraft/mc-mods/singulo/files/10772454) against the pinned SHA-256 values. Only maintained-branch CI artifacts are eligible for promotion. Keep the 0.2.8 tags for 0.30.x.
+
 ## Applied Singulo 0.3.3 / Singulo 1.0.0
 
 The exact dependency is `[1.0.0]`. GameTests must report that version at runtime.
