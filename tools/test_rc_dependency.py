@@ -1,4 +1,4 @@
-"""Check the exact stable Core dependency separately from distribution metadata expansion."""
+"""Check the Core runtime range and exact build pins separately from distribution metadata expansion."""
 import json
 from pathlib import Path
 import unittest
@@ -7,10 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CoreDependencyTest(unittest.TestCase):
-    def test_exact_release_per_loader(self):
+    def test_patch_range_and_exact_baseline_per_loader(self):
         props = dict(line.split("=", 1) for line in (ROOT / "gradle.properties").read_text().splitlines()
                      if "=" in line and not line.startswith("#"))
-        self.assertEqual(props["singulo_version_range"], "[1.0.0]")
+        self.assertEqual(props["singulo_version_range"], "[1.0.0,1.1.0-alpha)")
         minecraft = props["minecraft_version"]
         pins = json.loads((ROOT / "tools/dependencies.json").read_text())
         core = {name: pin for name, pin in pins.items() if pin["property"] == "singuloJar"}
@@ -31,5 +31,5 @@ class CoreDependencyTest(unittest.TestCase):
             self.assertRegex(suffix, r"^[0-9]{1,3}$")
             file_id = prefix + suffix.zfill(3)
             notes = ROOT / "docs/curseforge" / f"changelog-{props['mod_version']}.md"
-            self.assertIn("Requires Singulo 1.0.0 on ", notes.read_text())
+            self.assertIn("Requires Singulo 1.0.x on ", notes.read_text())
             self.assertIn(f"https://www.curseforge.com/minecraft/mc-mods/singulo/files/{file_id})", notes.read_text())
